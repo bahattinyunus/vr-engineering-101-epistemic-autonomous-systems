@@ -4,9 +4,6 @@
 
 # 🌌 Sanal Gerçeklik Mühendisliği 101: Epistemik ve Otonom Sistemler (VR Engineering 101)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 [![Lab](https://img.shields.io/badge/Lab-Meta--Engineering_Research-darkred.svg)](#)
 [![Stack](https://img.shields.io/badge/Stack-C%2B%2B20%20%7C%20ROS2%20%7C%20PyTorch-blue.svg)](#)
 [![Methodology](https://img.shields.io/badge/Methodology-Autodidact%20%7C%20Monk%20Mode-black.svg)](#)
